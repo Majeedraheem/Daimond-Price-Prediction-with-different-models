@@ -1,6 +1,8 @@
 # Diamond Price Estimation | Model Comparison in Python
 
-How much can a diamond’s size, dimensions, and quality grades tell us about its recorded price? I compared three regression approaches on a public diamonds dataset. **Gradient boosting lowered average error from $728 for linear regression to $295 on the same holdout.**
+I built a Python regression comparison to estimate recorded diamond prices from size, dimensions, and quality grades. To make the comparison reproducible, I used a public dataset and compared three models on the same 16,172 held-out records.
+
+**Main finding.** Gradient boosting reduced mean absolute error from **$728 to $295** compared with linear regression. The best model provides a benchmark for spotting unusual price differences.
 
 [Verification script](analysis/verify.py) · [Public dataset](https://github.com/mwaskom/seaborn-data/blob/master/diamonds.csv) · [Original report](Diamond%20Analysis%20Report.docx)
 
